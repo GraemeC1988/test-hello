@@ -1,0 +1,117 @@
+authentication 419
+
+Log1
+Sun 12 Oct 2025 16:34:28 BST *****************************
+Sun 12 Oct 2025 16:34:28 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:34:28 BST ***** DEPLOYED artifacts        :  ,slc-auth-properties-files-JBPAUT.REL.4.0.76-jar-with-dependencies.jar,login-2.0.179-RELEASE.war
+Sun 12 Oct 2025 16:34:28 BST ***** SKIPPED artifacts        :  ,cp-passwordreset-verifyotp-2.0.164-RELEASE.war,cp-ars-okta-war-2.0.79-RELEASE.war,cp-aut-res-1.0.104.war,cp-ars-res-1.1.43.war
+Sun 12 Oct 2025 16:34:28 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:34:28 BST *****************************
+
+
+Log2
+Sun 12 Oct 2025 16:35:55 BST *****************************
+Sun 12 Oct 2025 16:35:55 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:35:55 BST ***** DEPLOYED artifacts        :  ,slc-auth-properties-files-JBPAUT.REL.4.0.76-jar-with-dependencies.jar,login-2.0.179-RELEASE.war
+Sun 12 Oct 2025 16:35:55 BST ***** SKIPPED artifacts        :  ,cp-passwordreset-verifyotp-2.0.164-RELEASE.war,cp-ars-okta-war-2.0.79-RELEASE.war,cp-aut-res-1.0.104.war,cp-ars-res-1.1.43.war
+Sun 12 Oct 2025 16:35:55 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:35:55 BST *****************************
+
+
+-----------------------------------------------------------------------------------
+customer 5720
+
+Log1
+Sun 12 Oct 2025 16:38:04 BST *****************************
+Sun 12 Oct 2025 16:38:04 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:38:04 BST ***** DEPLOYED artifacts        :  ,slc-cust-properties-files-JBPCUS.REL.4.0.124-jar-with-dependencies.jar,cp-gro-home-3.0.986-RELEASE.war,cp-afe-war-1.0.858-RELEASE.war,cp-ft2425-app-2.0.106-RELEASE.war,cp-ft2526-app-2.0.54-RELEASE.war
+Sun 12 Oct 2025 16:38:04 BST ***** SKIPPED artifacts        :  ,cp-pt2425-app-1.0.60-RELEASE.war,cp-pt2526-app-1.0.18-RELEASE.war,cp-cny-war-2.0.424-RELEASE.war,cp-sponsor2425-app-2.0.11-RELEASE.war,cp-sponsor2526-app-2.0.17-RELEASE.war,cp-iag-pages-2.0.238-RELEASE.war,cp-afe-res-1.0.549-RELEASE.war,cp-pt2425-res-1.0.4-RELEASE.war,cp-pt2526-res-1.0.4-RELEASE.war,cp-ft2425-res-1.0.14-RELEASE.war,cp-ft2526-res-1.0.8-RELEASE.war,cp-cny-res-1.0.357.war,cp-common-res-2.0.297.war,cp-hom-res-1.0.125-RELEASE.war,cp-sponsor2425-res-1.0.2-RELEASE.war,cp-sponsor2526-res-1.0.7-RELEASE.war
+Sun 12 Oct 2025 16:38:04 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:38:04 BST *****************************
+
+Log2
+Sun 12 Oct 2025 16:39:27 BST *****************************
+Sun 12 Oct 2025 16:39:27 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:39:27 BST ***** DEPLOYED artifacts        :  ,slc-cust-properties-files-JBPCUS.REL.4.0.124-jar-with-dependencies.jar,cp-gro-home-3.0.986-RELEASE.war,cp-afe-war-1.0.858-RELEASE.war,cp-ft2425-app-2.0.106-RELEASE.war,cp-ft2526-app-2.0.54-RELEASE.war
+Sun 12 Oct 2025 16:39:27 BST ***** SKIPPED artifacts        :  ,cp-pt2425-app-1.0.60-RELEASE.war,cp-pt2526-app-1.0.18-RELEASE.war,cp-cny-war-2.0.424-RELEASE.war,cp-sponsor2425-app-2.0.11-RELEASE.war,cp-sponsor2526-app-2.0.17-RELEASE.war,cp-iag-pages-2.0.238-RELEASE.war,cp-afe-res-1.0.549-RELEASE.war,cp-pt2425-res-1.0.4-RELEASE.war,cp-pt2526-res-1.0.4-RELEASE.war,cp-ft2425-res-1.0.14-RELEASE.war,cp-ft2526-res-1.0.8-RELEASE.war,cp-cny-res-1.0.357.war,cp-common-res-2.0.297.war,cp-hom-res-1.0.125-RELEASE.war,cp-sponsor2425-res-1.0.2-RELEASE.war,cp-sponsor2526-res-1.0.7-RELEASE.war
+Sun 12 Oct 2025 16:39:27 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:39:27 BST *****************************
+
+
+---------------------------------------------------------------------------------
+new-customer 749
+
+Log1
+Sun 12 Oct 2025 16:40:55 BST *****************************
+Sun 12 Oct 2025 16:40:55 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:40:55 BST ***** DEPLOYED artifacts        :  ,slc-new-cust-properties-files-JBPNEWCUS.REL.1.0.55-jar-with-dependencies.jar,cp-apply-pgm-JAVPGM.1.0.771-RELEASE.war,cp-pgl2425-war-1.1.74-RELEASE.war,cp-pgl2526-war-1.1.39-RELEASE.war
+Sun 12 Oct 2025 16:40:55 BST ***** SKIPPED artifacts        :  ,cp-pgl-lander-war-3.0.1564-RELEASE.war,cp-apply-dsa-JAVDSA.2.0.182-RELEASE.war,cp-pgl2324-war-1.1.36-RELEASE.war,cp-applyptml-qbuilder-2.0.600-RELEASE.war,cp-document-upload-3.0.180-RELEASE.war,funnel-1.0.55-RELEASE.war
+Sun 12 Oct 2025 16:40:55 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:40:55 BST *****************************
+
+Log2
+Sun 12 Oct 2025 16:41:55 BST *****************************
+Sun 12 Oct 2025 16:41:55 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:41:55 BST ***** DEPLOYED artifacts        :  ,slc-new-cust-properties-files-JBPNEWCUS.REL.1.0.55-jar-with-dependencies.jar,cp-apply-pgm-JAVPGM.1.0.771-RELEASE.war,cp-pgl2425-war-1.1.74-RELEASE.war,cp-pgl2526-war-1.1.39-RELEASE.war
+Sun 12 Oct 2025 16:41:55 BST ***** SKIPPED artifacts        :  ,cp-pgl-lander-war-3.0.1564-RELEASE.war,cp-apply-dsa-JAVDSA.2.0.182-RELEASE.war,cp-pgl2324-war-1.1.36-RELEASE.war,cp-applyptml-qbuilder-2.0.600-RELEASE.war,cp-document-upload-3.0.180-RELEASE.war,funnel-1.0.55-RELEASE.war
+Sun 12 Oct 2025 16:41:55 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:41:55 BST *****************************
+
+----------------------------------------------------------------------------------
+ht-services 130
+
+Log1
+Sun 12 Oct 2025 16:43:12 BST *****************************
+Sun 12 Oct 2025 16:43:12 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:43:12 BST ***** DEPLOYED artifacts        :  ,slc-ht-srv-properties-files-JBPHTSRV.REL.4.0.7-jar-with-dependencies.jar,jws-aft2526-app-1.0.46-RELEASE.war
+Sun 12 Oct 2025 16:43:12 BST ***** SKIPPED artifacts        :  ,jws-aft2425-app-1.0.84-RELEASE.war
+Sun 12 Oct 2025 16:43:12 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:43:12 BST *****************************
+
+Log2
+Sun 12 Oct 2025 16:44:09 BST *****************************
+Sun 12 Oct 2025 16:44:09 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:44:09 BST ***** DEPLOYED artifacts        :  ,slc-ht-srv-properties-files-JBPHTSRV.REL.4.0.7-jar-with-dependencies.jar,jws-aft2526-app-1.0.46-RELEASE.war
+Sun 12 Oct 2025 16:44:09 BST ***** SKIPPED artifacts        :  ,jws-aft2425-app-1.0.84-RELEASE.war
+Sun 12 Oct 2025 16:44:09 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:44:09 BST *****************************
+
+---------------------------------------------------------------------------------
+services 760
+
+Log1
+Sun 12 Oct 2025 16:45:38 BST *****************************
+Sun 12 Oct 2025 16:45:38 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:45:38 BST ***** DEPLOYED artifacts        :  ,slc-srv-properties-files-JBPSRV.REL.4.0.23-jar-with-dependencies.jar,jws-apt2425-app-1.0.38-RELEASE.war,jws-apt2526-app-1.0.24-RELEASE.war
+Sun 12 Oct 2025 16:45:38 BST ***** SKIPPED artifacts        :  ,sfd-add-war-1.1.160.war,jws-ban-war-1.0.75.war,sfd-correspondence-service-war-3.0.127-RELEASE.war,sfd-customer-service-war-2.0.125-RELEASE.war,jws-evi-war-2.0.266-RELEASE.war,jws-hom-war-1.0.374-RELEASE.war,sfd-nino-war-1.1.55.war,jws-pay-war-JWSPAY16B.1.0.115.war,jws-rep-war-1.1.0-21.war,generate-otp-service-1.0.59-RELEASE.war,otp-data-service-1.0.36-RELEASE.war,jws-auth-war-1.0.289-RELEASE.war,validate-otp-service-1.0.34-RELEASE.war,notify-auth-service-1.0.84-RELEASE.war,request-otp-service-1.0.33-RELEASE.war,send-otp-service-1.0.33-RELEASE.war
+Sun 12 Oct 2025 16:45:38 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:45:38 BST *****************************
+
+Log2
+Sun 12 Oct 2025 16:47:00 BST *****************************
+Sun 12 Oct 2025 16:47:00 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:47:00 BST ***** DEPLOYED artifacts        :  ,slc-srv-properties-files-JBPSRV.REL.4.0.23-jar-with-dependencies.jar,jws-apt2425-app-1.0.38-RELEASE.war,jws-apt2526-app-1.0.24-RELEASE.war
+Sun 12 Oct 2025 16:47:00 BST ***** SKIPPED artifacts        :  ,sfd-add-war-1.1.160.war,jws-ban-war-1.0.75.war,sfd-correspondence-service-war-3.0.127-RELEASE.war,sfd-customer-service-war-2.0.125-RELEASE.war,jws-evi-war-2.0.266-RELEASE.war,jws-hom-war-1.0.374-RELEASE.war,sfd-nino-war-1.1.55.war,jws-pay-war-JWSPAY16B.1.0.115.war,jws-rep-war-1.1.0-21.war,generate-otp-service-1.0.59-RELEASE.war,otp-data-service-1.0.36-RELEASE.war,jws-auth-war-1.0.289-RELEASE.war,validate-otp-service-1.0.34-RELEASE.war,notify-auth-service-1.0.84-RELEASE.war,request-otp-service-1.0.33-RELEASE.war,send-otp-service-1.0.33-RELEASE.war
+Sun 12 Oct 2025 16:47:00 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:47:00 BST *****************************
+
+---------------------------------------------------------------------------------
+new-services 219
+
+Log1
+Sun 12 Oct 2025 16:49:10 BST *****************************
+Sun 12 Oct 2025 16:49:10 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:49:10 BST ***** DEPLOYED artifacts        :  ,slc-new-srv-properties-files-JBPNEWSRV.REL.1.0.24-jar-with-dependencies.jar,jws-ptml2425-app-1.0.35-RELEASE.war,jws-ptml2526-app-1.0.18-RELEASE.war
+Sun 12 Oct 2025 16:49:10 BST ***** SKIPPED artifacts        :  ,jws-pglsfni2324-war-1.1.13-RELEASE.war,jws-pglsfni2425-war-1.1.19-RELEASE.war,jws-pglsfni-generic-war-1.1.4-RELEASE.war,cp-datastore-service-1.0.29-RELEASE.war,jws-application-service-2.1.14-RELEASE.war,jws-cus-war-1.0.230-RELEASE.war,ma-summary-jpa-1.0.43-RELEASE.war,noticeboard-rest-1.1.6-RELEASE.war
+Sun 12 Oct 2025 16:49:10 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:49:10 BST *****************************
+
+Log2
+Sun 12 Oct 2025 16:50:27 BST *****************************
+Sun 12 Oct 2025 16:50:27 BST ***** RESULT: MODE=USE_SUPPLIED, ENVIRONMENT=LIVE
+Sun 12 Oct 2025 16:50:27 BST ***** DEPLOYED artifacts        :  ,slc-new-srv-properties-files-JBPNEWSRV.REL.1.0.24-jar-with-dependencies.jar,jws-ptml2425-app-1.0.35-RELEASE.war,jws-ptml2526-app-1.0.18-RELEASE.war
+Sun 12 Oct 2025 16:50:27 BST ***** SKIPPED artifacts        :  ,jws-pglsfni2324-war-1.1.13-RELEASE.war,jws-pglsfni2425-war-1.1.19-RELEASE.war,jws-pglsfni-generic-war-1.1.4-RELEASE.war,cp-datastore-service-1.0.29-RELEASE.war,jws-application-service-2.1.14-RELEASE.war,jws-cus-war-1.0.230-RELEASE.war,ma-summary-jpa-1.0.43-RELEASE.war,noticeboard-rest-1.1.6-RELEASE.war
+Sun 12 Oct 2025 16:50:27 BST ***** FAILED TO DEPLOY artifacts: 
+Sun 12 Oct 2025 16:50:27 BST *****************************
+
+-------------------------------------------------------------------------------
